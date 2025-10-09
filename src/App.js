@@ -37,9 +37,9 @@ const siteData = {
     },
   ],
   achievements: [
-    "Built a personal portfolio website.",
-    "Contributed to open-source projects.",
-    "Participated in national coding competitions.",
+    "Built a personal portfolio website. | Computer Science Data Scientist ",
+    "Contributed to open-source projects. | LinkedIn https://www.linkedin.com/in/salehkhaledal-zhrani",
+    "Best regards Saleh Khaled Al-Zahrani |CV https://drive.google.com/file/d/1-kR4NVFXhJVlR2-IqXPVE5fzf1FNYlZ8/view?usp=sharing",
   ],
 };
 
@@ -89,6 +89,3 @@ function App() {
 }
 
 export default App;
-
-
-
